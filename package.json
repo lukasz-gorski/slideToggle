@@ -1,14 +1,32 @@
 {
   "name": "@roghz/slidetoggle",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "description": "Vanilla slideToggle",
+  "type": "module",
   "main": "index.js",
+  "module": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./index.js": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test/api.test.mjs"
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/lukasz-gorski/slideToggle.git"
+    "url": "git+https://github.com/lukasz-gorski/slideToggle.git"
   },
   "keywords": [
     "slide",
@@ -16,7 +34,7 @@
     "slidetoggle"
   ],
   "author": "Łukasz Górski",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/lukasz-gorski/slideToggle/issues"
   },
